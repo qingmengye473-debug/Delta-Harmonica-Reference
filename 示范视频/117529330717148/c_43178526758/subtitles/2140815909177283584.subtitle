@@ -1,0 +1,748 @@
+{
+  "font_size": 0.4,
+  "font_color": "#FFFFFF",
+  "background_alpha": 0.5,
+  "background_color": "#9C27B0",
+  "Stroke": "none",
+  "type": "AIsubtitle",
+  "lang": "zh",
+  "version": "v1.7.0.4",
+  "body": [
+    {
+      "from": 5.24,
+      "to": 7.7,
+      "sid": 1,
+      "location": 2,
+      "content": "三角洲的口琴功能实装已经有一个月了",
+      "music": 0.0
+    },
+    {
+      "from": 7.7,
+      "to": 9.44,
+      "sid": 2,
+      "location": 2,
+      "content": "不知道大家都有没有拿到呢",
+      "music": 0.0
+    },
+    {
+      "from": 9.44,
+      "to": 11.5,
+      "sid": 3,
+      "location": 2,
+      "content": "作为一个时空口琴守夜人",
+      "music": 0.0
+    },
+    {
+      "from": 11.5,
+      "to": 14.36,
+      "sid": 4,
+      "location": 2,
+      "content": "口琴涵盖了C3到C63个八度的音高",
+      "music": 0.0
+    },
+    {
+      "from": 14.36,
+      "to": 16.65,
+      "sid": 5,
+      "location": 2,
+      "content": "适配绝大多数歌曲的主旋律",
+      "music": 0.0
+    },
+    {
+      "from": 16.65,
+      "to": 19.37,
+      "sid": 6,
+      "location": 2,
+      "content": "于是你就能看到网上各种各样的三角洲口琴",
+      "music": 0.0
+    },
+    {
+      "from": 19.37,
+      "to": 20.3,
+      "sid": 7,
+      "location": 2,
+      "content": "吹奏表演",
+      "music": 0.0
+    },
+    {
+      "from": 20.3,
+      "to": 23.22,
+      "sid": 8,
+      "location": 2,
+      "content": "看着网上大佬们吹出各种各样的曲子啊不行",
+      "music": 0.0
+    },
+    {
+      "from": 23.22,
+      "to": 24.66,
+      "sid": 9,
+      "location": 2,
+      "content": "你可以是跃跃欲试",
+      "music": 0.0
+    },
+    {
+      "from": 24.66,
+      "to": 27.29,
+      "sid": 10,
+      "location": 2,
+      "content": "但是真到实操的时候",
+      "music": 0.0
+    },
+    {
+      "from": 27.57,
+      "to": 30.25,
+      "sid": 11,
+      "location": 2,
+      "content": "一降645",
+      "music": 0.0
+    },
+    {
+      "from": 38.19,
+      "to": 40.91,
+      "sid": 12,
+      "location": 2,
+      "content": "事实证明此人实在是一个音乐白痴",
+      "music": 0.0
+    },
+    {
+      "from": 40.91,
+      "to": 44.09,
+      "sid": 13,
+      "location": 2,
+      "content": "被捕这种东西对我来说实在是一件痛苦的事情",
+      "music": 0.0
+    },
+    {
+      "from": 44.09,
+      "to": 45.81,
+      "sid": 14,
+      "location": 2,
+      "content": "自动吹奏软件虽然方便",
+      "music": 0.0
+    },
+    {
+      "from": 45.81,
+      "to": 47.45,
+      "sid": 15,
+      "location": 2,
+      "content": "但是终究不是自己吹的",
+      "music": 0.0
+    },
+    {
+      "from": 47.45,
+      "to": 48.45,
+      "sid": 16,
+      "location": 2,
+      "content": "没有感觉",
+      "music": 0.0
+    },
+    {
+      "from": 48.45,
+      "to": 51.36,
+      "sid": 17,
+      "location": 2,
+      "content": "那么有没有谱面可视化的办法呢",
+      "music": 0.0
+    },
+    {
+      "from": 51.36,
+      "to": 52.04,
+      "sid": 18,
+      "location": 2,
+      "content": "搜索一下",
+      "music": 0.0
+    },
+    {
+      "from": 52.04,
+      "to": 54.06,
+      "sid": 19,
+      "location": 2,
+      "content": "发现网上只有端游的相关内容",
+      "music": 0.0
+    },
+    {
+      "from": 54.06,
+      "to": 56.46,
+      "sid": 20,
+      "location": 2,
+      "content": "手游目前只有连点器自动演奏",
+      "music": 0.0
+    },
+    {
+      "from": 56.46,
+      "to": 58.08,
+      "sid": 21,
+      "location": 2,
+      "content": "那么既然没有",
+      "music": 0.0
+    },
+    {
+      "from": 58.08,
+      "to": 60.3,
+      "sid": 22,
+      "location": 2,
+      "content": "就自己做一个吧",
+      "music": 0.0
+    },
+    {
+      "from": 68.06,
+      "to": 70.98,
+      "sid": 23,
+      "location": 2,
+      "content": "于是我去搜集了网上移动端应用的开发",
+      "music": 0.0
+    },
+    {
+      "from": 70.98,
+      "to": 73.02,
+      "sid": 24,
+      "location": 2,
+      "content": "最终选用了android studio",
+      "music": 0.0
+    },
+    {
+      "from": 73.02,
+      "to": 74.18,
+      "sid": 25,
+      "location": 2,
+      "content": "一开始开发很难",
+      "music": 0.0
+    },
+    {
+      "from": 74.18,
+      "to": 77.41,
+      "sid": 26,
+      "location": 2,
+      "content": "不过好在我有呃广告位招租",
+      "music": 0.0
+    },
+    {
+      "from": 77.41,
+      "to": 79.47,
+      "sid": 27,
+      "location": 2,
+      "content": "不过最终经过我与大肥鱼",
+      "music": 0.0
+    },
+    {
+      "from": 79.47,
+      "to": 81.23,
+      "sid": 28,
+      "location": 2,
+      "content": "几天几夜的激情探讨之下",
+      "music": 0.0
+    },
+    {
+      "from": 81.23,
+      "to": 82.91,
+      "sid": 29,
+      "location": 2,
+      "content": "咱们这个谱面可视化应用",
+      "music": 0.0
+    },
+    {
+      "from": 82.91,
+      "to": 84.92,
+      "sid": 30,
+      "location": 2,
+      "content": "也是最终顺利降生了啊",
+      "music": 0.0
+    },
+    {
+      "from": 84.92,
+      "to": 86.88,
+      "sid": 31,
+      "location": 2,
+      "content": "鉴于三角洲口琴的UI布局",
+      "music": 0.0
+    },
+    {
+      "from": 86.88,
+      "to": 89.6,
+      "sid": 32,
+      "location": 2,
+      "content": "我选用了经典下落式音游figure rose的样式",
+      "music": 0.0
+    },
+    {
+      "from": 89.6,
+      "to": 92.7,
+      "sid": 33,
+      "location": 2,
+      "content": "资源包则来自苏巴拉西老师的高仿官皮",
+      "music": 0.0
+    },
+    {
+      "from": 92.7,
+      "to": 94.78,
+      "sid": 34,
+      "location": 2,
+      "content": "大家只需要准备好自己想要的",
+      "music": 0.0
+    },
+    {
+      "from": 94.78,
+      "to": 96.53,
+      "sid": 35,
+      "location": 2,
+      "content": "吹奏的歌曲的谜底文件",
+      "music": 0.0
+    },
+    {
+      "from": 96.53,
+      "to": 97.57,
+      "sid": 36,
+      "location": 2,
+      "content": "启动全浮窗后",
+      "music": 0.0
+    },
+    {
+      "from": 97.57,
+      "to": 99.67,
+      "sid": 37,
+      "location": 2,
+      "content": "将校准界面与游戏内UI对齐",
+      "music": 0.0
+    },
+    {
+      "from": 99.67,
+      "to": 102.01,
+      "sid": 38,
+      "location": 2,
+      "content": "点击左上角的按钮即可开始播放",
+      "music": 0.0
+    },
+    {
+      "from": 102.01,
+      "to": 103.73,
+      "sid": 39,
+      "location": 2,
+      "content": "你原本需要按的按键位置",
+      "music": 0.0
+    },
+    {
+      "from": 103.73,
+      "to": 105.53,
+      "sid": 40,
+      "location": 2,
+      "content": "会像音游一样下落下来",
+      "music": 0.0
+    },
+    {
+      "from": 105.53,
+      "to": 107.39,
+      "sid": 41,
+      "location": 2,
+      "content": "实现谱面的可视化了",
+      "music": 0.0
+    },
+    {
+      "from": 107.39,
+      "to": 110.77,
+      "sid": 42,
+      "location": 2,
+      "content": "三角洲手游的口琴UI布局由两层按钮组成",
+      "music": 0.0
+    },
+    {
+      "from": 110.77,
+      "to": 112.87,
+      "sid": 43,
+      "location": 2,
+      "content": "音高一位区域唱名曲",
+      "music": 0.0
+    },
+    {
+      "from": 112.87,
+      "to": 114.91,
+      "sid": 44,
+      "location": 2,
+      "content": "应用内设立了两种指示类型",
+      "music": 0.0
+    },
+    {
+      "from": 114.91,
+      "to": 116.03,
+      "sid": 45,
+      "location": 2,
+      "content": "音符与指示圈",
+      "music": 0.0
+    },
+    {
+      "from": 116.03,
+      "to": 118.77,
+      "sid": 46,
+      "location": 2,
+      "content": "默认设置下音高移位区采用指示圈",
+      "music": 0.0
+    },
+    {
+      "from": 118.77,
+      "to": 120.75,
+      "sid": 47,
+      "location": 2,
+      "content": "唱名采用下落式音符",
+      "music": 0.0
+    },
+    {
+      "from": 120.75,
+      "to": 122.43,
+      "sid": 48,
+      "location": 2,
+      "content": "大家如果觉得读谱困难",
+      "music": 0.0
+    },
+    {
+      "from": 122.43,
+      "to": 123.95,
+      "sid": 49,
+      "location": 2,
+      "content": "可以自行修改参数",
+      "music": 0.0
+    },
+    {
+      "from": 123.95,
+      "to": 125.25,
+      "sid": 50,
+      "location": 2,
+      "content": "我也添加了设置码",
+      "music": 0.0
+    },
+    {
+      "from": 125.25,
+      "to": 128.13,
+      "sid": 51,
+      "location": 2,
+      "content": "方便大家在每个设备之间快速同步设置",
+      "music": 0.0
+    },
+    {
+      "from": 131.78,
+      "to": 132.78,
+      "sid": 52,
+      "location": 2,
+      "content": "那么讲到这儿",
+      "music": 0.0
+    },
+    {
+      "from": 132.78,
+      "to": 134.28,
+      "sid": 53,
+      "location": 2,
+      "content": "可能就会有小伙伴问了",
+      "music": 0.0
+    },
+    {
+      "from": 134.28,
+      "to": 134.98,
+      "sid": 54,
+      "location": 2,
+      "content": "Up up up",
+      "music": 0.0
+    },
+    {
+      "from": 134.98,
+      "to": 136.38,
+      "sid": 55,
+      "location": 2,
+      "content": "你这个软件会不会封号啊",
+      "music": 0.0
+    },
+    {
+      "from": 136.38,
+      "to": 138.23,
+      "sid": 56,
+      "location": 2,
+      "content": "回答是基本是不会的",
+      "music": 0.0
+    },
+    {
+      "from": 141.57,
+      "to": 142.75,
+      "sid": 57,
+      "location": 2,
+      "content": "自己的账号没有",
+      "music": 0.0
+    },
+    {
+      "from": 142.75,
+      "to": 145.57,
+      "sid": 58,
+      "location": 2,
+      "content": "也不应该有触发反作弊策略的情况",
+      "music": 0.0
+    },
+    {
+      "from": 145.57,
+      "to": 147.77,
+      "sid": 59,
+      "location": 2,
+      "content": "因为应用本身只会调用悬浮窗",
+      "music": 0.0
+    },
+    {
+      "from": 147.77,
+      "to": 149.53,
+      "sid": 60,
+      "location": 2,
+      "content": "通知栏与前台服务",
+      "music": 0.0
+    },
+    {
+      "from": 149.53,
+      "to": 151.78,
+      "sid": 61,
+      "location": 2,
+      "content": "不会与游戏有任何交互",
+      "music": 0.0
+    },
+    {
+      "from": 151.78,
+      "to": 153.1,
+      "sid": 62,
+      "location": 2,
+      "content": "项目本身开源",
+      "music": 0.0
+    },
+    {
+      "from": 153.1,
+      "to": 155.04,
+      "sid": 63,
+      "location": 2,
+      "content": "大家可以在GITHUB上找到",
+      "music": 0.0
+    },
+    {
+      "from": 155.04,
+      "to": 157.58,
+      "sid": 64,
+      "location": 2,
+      "content": "包括决定应用权限的android manifest",
+      "music": 0.0
+    },
+    {
+      "from": 157.58,
+      "to": 160.829,
+      "sid": 65,
+      "location": 2,
+      "content": "点长ml文件与所有脚本的源代码",
+      "music": 0.0
+    },
+    {
+      "from": 161.509,
+      "to": 163.889,
+      "sid": 66,
+      "location": 2,
+      "content": "最后就是不重要的闲聊了",
+      "music": 0.0
+    },
+    {
+      "from": 163.889,
+      "to": 165.229,
+      "sid": 67,
+      "location": 2,
+      "content": "前两天我看到了游戏",
+      "music": 0.0
+    },
+    {
+      "from": 165.229,
+      "to": 167.45,
+      "sid": 68,
+      "location": 2,
+      "content": "葡萄君采访羚羊天上策划的帖子",
+      "music": 0.0
+    },
+    {
+      "from": 167.45,
+      "to": 170.75,
+      "sid": 69,
+      "location": 2,
+      "content": "看到三角洲的策划团队所说的银幕定义",
+      "music": 0.0
+    },
+    {
+      "from": 170.75,
+      "to": 171.89,
+      "sid": 70,
+      "location": 2,
+      "content": "沙盒画里",
+      "music": 0.0
+    },
+    {
+      "from": 171.89,
+      "to": 172.69,
+      "sid": 71,
+      "location": 2,
+      "content": "大致就是",
+      "music": 0.0
+    },
+    {
+      "from": 172.69,
+      "to": 175.47,
+      "sid": 72,
+      "location": 2,
+      "content": "他们不再只将三角洲设计成单纯的对抗",
+      "music": 0.0
+    },
+    {
+      "from": 175.47,
+      "to": 178.91,
+      "sid": 73,
+      "location": 2,
+      "content": "而是开始给其他休闲娱乐的方向提供玩法",
+      "music": 0.0
+    },
+    {
+      "from": 178.91,
+      "to": 180.91,
+      "sid": 74,
+      "location": 2,
+      "content": "让玩家自己找到游戏的乐趣",
+      "music": 0.0
+    },
+    {
+      "from": 180.91,
+      "to": 182.31,
+      "sid": 75,
+      "location": 2,
+      "content": "而非石灰弹",
+      "music": 0.0
+    },
+    {
+      "from": 182.31,
+      "to": 184.31,
+      "sid": 76,
+      "location": 2,
+      "content": "虽然自去年10月份后",
+      "music": 0.0
+    },
+    {
+      "from": 184.31,
+      "to": 186.39,
+      "sid": 77,
+      "location": 2,
+      "content": "本人对三角洲也是跟社区一样",
+      "music": 0.0
+    },
+    {
+      "from": 186.39,
+      "to": 187.88,
+      "sid": 78,
+      "location": 2,
+      "content": "该喷喷该骂骂",
+      "music": 0.0
+    },
+    {
+      "from": 187.88,
+      "to": 188.68,
+      "sid": 79,
+      "location": 2,
+      "content": "也有人问过",
+      "music": 0.0
+    },
+    {
+      "from": 188.68,
+      "to": 188.96,
+      "sid": 80,
+      "location": 2,
+      "content": "我",
+      "music": 0.0
+    },
+    {
+      "from": 188.96,
+      "to": 191.96,
+      "sid": 81,
+      "location": 2,
+      "content": "花这么多功夫去给三角龙子做成这样一个软件",
+      "music": 0.0
+    },
+    {
+      "from": 191.96,
+      "to": 192.92,
+      "sid": 82,
+      "location": 2,
+      "content": "真的值得吗",
+      "music": 0.0
+    },
+    {
+      "from": 192.92,
+      "to": 194.65,
+      "sid": 83,
+      "location": 2,
+      "content": "但回看这两个赛季",
+      "music": 0.0
+    },
+    {
+      "from": 194.65,
+      "to": 196.89,
+      "sid": 84,
+      "location": 2,
+      "content": "无论是天下无和还是钓鱼系统",
+      "music": 0.0
+    },
+    {
+      "from": 196.89,
+      "to": 198.37,
+      "sid": 85,
+      "location": 2,
+      "content": "手游人口情琳琅",
+      "music": 0.0
+    },
+    {
+      "from": 198.37,
+      "to": 199.79,
+      "sid": 86,
+      "location": 2,
+      "content": "天上真的有所转变",
+      "music": 0.0
+    },
+    {
+      "from": 199.79,
+      "to": 202.22,
+      "sid": 87,
+      "location": 2,
+      "content": "也说到做到如此",
+      "music": 0.0
+    },
+    {
+      "from": 202.22,
+      "to": 203.68,
+      "sid": 88,
+      "location": 2,
+      "content": "我认为付出这些精力",
+      "music": 0.0
+    },
+    {
+      "from": 203.68,
+      "to": 206.52,
+      "sid": 89,
+      "location": 2,
+      "content": "为这个社区开发一个可能有所帮助的工作",
+      "music": 0.0
+    },
+    {
+      "from": 206.52,
+      "to": 208.72,
+      "sid": 90,
+      "location": 2,
+      "content": "何乐而不为呢",
+      "music": 0.14545453884297316
+    },
+    {
+      "from": 219.839,
+      "to": 221.359,
+      "sid": 91,
+      "location": 2,
+      "content": "字幕大吉大利",
+      "music": 0.999999910634503
+    },
+    {
+      "from": 221.359,
+      "to": 222.0,
+      "sid": 92,
+      "location": 2,
+      "content": "送不",
+      "music": 0.9999995024878097
+    }
+  ]
+}
